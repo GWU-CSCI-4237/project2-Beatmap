@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">beatMap</string>
+
+    <!-- Encabezado -->
+    <string name="discover">DESCUBRIR</string>
+    <string name="home_title">Encuentra tu\nfrecuencia.</string>
+    <string name="home_subtitle">Descubre música más allá de lo que escuchas habitualmente.</string>
+
+    <!-- Búsqueda -->
+    <string name="search_artists">Buscar artistas...</string>
+    <string name="clear">Borrar</string>
+
+    <!-- Géneros -->
+    <string name="explore_genres">EXPLORAR GÉNEROS</string>
+    <string name="genre_all">Todos</string>
+    <string name="genre_electronic">Electrónica</string>
+    <string name="genre_house">House</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_hip_hop">Hip-Hop</string>
+    <string name="genre_indie">Indie</string>
+    <string name="genre_rnb">R&amp;B</string>
+
+    <!-- Descubre música -->
+    <string name="your_next_discovery">TU PRÓXIMO DESCUBRIMIENTO</string>
+    <string name="go_beyond_familiar">VE MÁS ALLÁ\nDE LO CONOCIDO.</string>
+    <string name="discover_something_unexpected">Descubre algo\ninesperado.</string>
+    <string name="discovery_description">Busca artistas, explora nuevos géneros y encuentra tu próximo sonido favorito.</string>
+    <string name="shake_to_discover">Agita para descubrir  →</string>
+    <string name="shake_dialog_title">Agita para descubrir</string>
+    <string name="let_music_find_you">Deja que la música te encuentre.</string>
+    <string name="shake_instructions">Agita tu teléfono para descubrir algo inesperado.</string>
+    <string name="finding_next_artist">Buscando tu próximo artista...</string>
+    <string name="your_discovery">TU DESCUBRIMIENTO</string>
+    <string name="view_artist_profile">Ver perfil del artista →</string>
+    <string name="waiting_for_shake">Esperando tu movimiento...</string>
+    <string name="accelerometer_ready">Acelerómetro listo</string>
+    <string name="accelerometer_unavailable">Acelerómetro no disponible</string>
+    <string name="done">Listo</string>
+    <string name="discover_again">Descubrir de nuevo</string>
+    <string name="selected_genre">Género seleccionado: %1$s</string>
+
+    <!-- Carga y errores -->
+    <string name="finding_frequency">Encontrando tu frecuencia...</string>
+    <string name="no_discovery_artists">No se encontraron artistas. ¡Prueba otro género!</string>
+    <string name="discovery_failed">No se pudo descubrir música. Inténtalo de nuevo.</string>
+    <string name="unable_to_load_music">No se pudo cargar la música. Inténtalo de nuevo.</string>
+
+    <!-- Artistas -->
+    <string name="featured_artists">ARTISTAS DESTACADOS</string>
+    <string name="no_artists_genre">No se encontraron artistas para este género.</string>
+    <string name="artist_to_explore">ARTISTA POR DESCUBRIR</string>
+    <string name="discover_artist">Descubrir artista</string>
+    <string name="view_artist">VER ARTISTA  →</string>
+    <string name="country_unknown">País desconocido</string>
+    <string name="artist">Artista</string>
+    <string name="no_artists_search">No se encontraron artistas. ¡Prueba otra búsqueda!</string>
+
+    <!-- Álbumes y canciones -->
+    <string name="albums_to_explore">ÁLBUMES POR DESCUBRIR</string>
+    <string name="no_albums_genre">Todavía no hay álbumes disponibles para este género.</string>
+    <string name="songs_to_discover">CANCIONES POR DESCUBRIR</string>
+    <string name="no_tracks_available">Todavía no hay canciones disponibles.</string>
+    <string name="search_results">RESULTADOS DE BÚSQUEDA</string>
+    <string name="album_artwork">Portada del álbum</string>
+
+    <!-- Mensaje inicial -->
+    <string name="choose_genre_message">Elige un género para explorar artistas, álbumes y canciones.</string>
+
+    <!-- PANTALLA DE BIBLIOTECA -->
+    <string name="library_your_music">TU MÚSICA.</string>
+    <string name="library_title">Tu biblioteca</string>
+    <string name="library_subtitle">Tu música. Tus colecciones. Tu mundo.</string>
+    <string name="library_create_playlist">+  CREAR LISTA</string>
+
+    <string name="library_saved_albums">ÁLBUMES GUARDADOS</string>
+    <string name="library_saved_albums_count">%1$d álbumes</string>
+    <string name="library_no_saved_albums">Todavía no hay álbumes guardados</string>
+    <string name="library_no_saved_albums_subtitle">Explora artistas y guarda álbumes para crear tu colección.</string>
+    <string name="library_remove_album">ELIMINAR ÁLBUM</string>
+    <string name="library_album_cover">Portada del álbum</string>
+
+    <string name="library_playlists">TUS LISTAS</string>
+    <string name="library_playlists_count">%1$d listas</string>
+    <string name="library_no_playlists">Todavía no hay listas</string>
+    <string name="library_no_playlists_subtitle">Crea tu primera lista y empieza a recopilar tu música favorita.</string>
+    <string name="library_open_playlist">ABRIR LISTA  →</string>
+    <string name="library_delete">Eliminar</string>
+
+    <string name="library_error_playlists">No se pudieron cargar tus listas.</string>
+    <string name="library_error_albums">No se pudieron cargar tus álbumes guardados.</string>
+    <string name="library_error_remove">No se pudo eliminar el álbum.</string>
+    <string name="library_error_delete">No se pudo eliminar la lista.</string>
+
+    <string name="library_create_dialog_title">Crear lista</string>
+    <string name="library_create_dialog_subtitle">Dale un nombre a tu nueva colección.</string>
+    <string name="library_playlist_name">Nombre de la lista</string>
+    <string name="library_create">Crear</string>
+    <string name="library_cancel">Cancelar</string>
+
+    <string name="profile_your_profile">TU PERFIL</string>
+    <string name="profile_headline">Tu espacio.\nTu sonido.</string>
+    <string name="profile_default_name">Usuario de Beatmap</string>
+    <string name="profile_member">♫  MIEMBRO DE BEATMAP</string>
+    <string name="profile_account_information">INFORMACIÓN DE LA CUENTA</string>
+    <string name="profile_display_name">NOMBRE PARA MOSTRAR</string>
+    <string name="profile_email_address">CORREO ELECTRÓNICO</string>
+    <string name="profile_save_changes">GUARDAR CAMBIOS</string>
+    <string name="profile_cancel">Cancelar</string>
+    <string name="profile_edit">EDITAR PERFIL</string>
+    <string name="profile_logout">CERRAR SESIÓN  →</string>
+    <string name="profile_load_error">No se pudo cargar tu nombre de perfil.</string>
+    <string name="profile_update_success">¡Perfil actualizado correctamente!</string>
+    <string name="profile_update_error">No se pudo actualizar tu perfil.</string>
+    <string name="profile_empty_name">El nombre no puede estar vacío.</string>
+
+    <string name="playlist_back_library">←  Volver a la biblioteca</string>
+    <string name="playlist_collection">TU COLECCIÓN</string>
+    <string name="playlist_songs_saved">%1$d canciones guardadas</string>
+    <string name="playlist_song_saved">%1$d canción guardada</string>
+    <string name="playlist_tagline">TU MÚSICA, TU FRECUENCIA</string>
+    <string name="playlist_tracklist">LISTA DE CANCIONES</string>
+    <string name="playlist_tracks_count">%1$d CANCIONES</string>
+    <string name="playlist_load_error">No se pudieron cargar tus canciones guardadas.</string>
+    <string name="playlist_try_again">Intentar de nuevo</string>
+    <string name="playlist_empty_title">Tu lista está esperando.</string>
+    <string name="playlist_empty_subtitle">Descubre música y añade tu primera canción.</string>
+    <string name="playlist_remove_song">Eliminar</string>
+    <string name="playlist_remove_error">No se pudo eliminar esta canción.</string>
+    <string name="playlist_album_cover">Portada del álbum</string>
+
+    <string name="login_tagline">ENCUENTRA TU FRECUENCIA.</string>
+    <string name="login_headline">Descubre música,\nreinventada.</string>
+    <string name="login_description">Explora artistas, descubre nuevos sonidos y encuentra tu próxima canción favorita.</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_create_account">Crear una cuenta</string>
+    <string name="login_footer">DESCUBRE ALGO DIFERENTE</string>
+
+    <string name="artist_back_explore">←  VOLVER A EXPLORAR</string>
+    <string name="artist_profile">PERFIL DEL ARTISTA</string>
+    <string name="artist_about">SOBRE EL ARTISTA</string>
+    <string name="artist_country">País</string>
+    <string name="artist_type">Tipo de artista</string>
+    <string name="artist_musicbrainz_score">Puntuación de MusicBrainz</string>
+    <string name="artist_genres_tags">Géneros y etiquetas</string>
+    <string name="artist_no_tags">No hay etiquetas disponibles.</string>
+    <string name="artist_unknown">Desconocido</string>
+    <string name="artist_discography">Discografía</string>
+    <string name="artist_discography_subtitle">Explora álbumes y descubre canciones.</string>
+    <string name="artist_discography_error">No se pudo cargar la discografía. Inténtalo de nuevo.</string>
+    <string name="artist_no_albums">No se encontraron álbumes ni EP.</string>
+    <string name="artist_release">Lanzamiento</string>
+    <string name="artist_release_date_unknown">Fecha de lanzamiento desconocida</string>
+    <string name="artist_album_cover">Portada del álbum</string>
+    <string name="artist_album_saved">¡Álbum guardado en tu biblioteca!</string>
+    <string name="artist_album_save_error">No se pudo guardar el álbum.</string>
+    <string name="artist_save_album">＋  Guardar álbum</string>
+    <string name="artist_hide_tracks">Ocultar canciones</string>
+    <string name="artist_view_tracks">Ver canciones</string>
+    <string name="artist_tracklist">LISTA DE CANCIONES</string>
+    <string name="artist_tracks_error">No se pudieron cargar las canciones.</string>
+    <string name="artist_no_tracks">No se encontraron canciones para este álbum.</string>
+    <string name="artist_add_song">+ Añadir</string>
+    <string name="artist_load_playlists_error">No se pudieron cargar las listas.</string>
+    <string name="artist_back_button">Volver a explorar</string>
+    <string name="artist_add_to_playlist">Añadir a una lista</string>
+    <string name="artist_no_playlists">Todavía no tienes listas. Crea una en tu biblioteca.</string>
+    <string name="artist_song_added">¡Canción añadida a %1$s!</string>
+    <string name="artist_add_song_error">No se pudo añadir la canción.</string>
+    <string name="artist_cancel">Cancelar</string>
+
+    <string name="signup_title">Crear cuenta</string>
+    <string name="signup_subtitle">Únete a Beatmap y encuentra tu frecuencia.</string>
+    <string name="signup_name">Nombre</string>
+    <string name="signup_email">Correo electrónico</string>
+    <string name="signup_password">Contraseña</string>
+    <string name="signup_confirm_password">Confirmar contraseña</string>
+    <string name="signup_button">Crear cuenta</string>
+    <string name="signup_login_prompt">¿Ya tienes una cuenta? Inicia sesión</string>
+</resources>

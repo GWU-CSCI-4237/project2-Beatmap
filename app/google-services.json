@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833645097925",
+    "project_id": "beatmap-c1a89",
+    "storage_bucket": "beatmap-c1a89.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833645097925:android:2baa304b8db73fd1f1d1ac",
+        "android_client_info": {
+          "package_name": "com.example.beatmap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCg6jEoCCkPJdpFunqzkvRNXhenZjVvPwc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

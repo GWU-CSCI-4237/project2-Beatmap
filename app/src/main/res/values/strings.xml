@@ -1,0 +1,181 @@
+<resources>
+    <string name="app_name">beatMap</string>
+
+    <!-- Home header -->
+    <string name="discover">DISCOVER</string>
+    <string name="home_title">Find your\nfrequency.</string>
+    <string name="home_subtitle">Discover music beyond your usual rotation.</string>
+
+    <!-- Search -->
+    <string name="search_artists">Search artists...</string>
+    <string name="clear">Clear</string>
+
+    <!-- Genres -->
+    <string name="explore_genres">EXPLORE GENRES</string>
+    <string name="genre_all">All</string>
+    <string name="genre_electronic">Electronic</string>
+    <string name="genre_house">House</string>
+    <string name="genre_jazz">Jazz</string>
+    <string name="genre_hip_hop">Hip-Hop</string>
+    <string name="genre_indie">Indie</string>
+    <string name="genre_rnb">R&amp;B</string>
+
+    <!-- Shake to Discover -->
+    <string name="your_next_discovery">YOUR NEXT DISCOVERY</string>
+    <string name="go_beyond_familiar">GO BEYOND\nTHE FAMILIAR.</string>
+    <string name="discover_something_unexpected">Discover something\nunexpected.</string>
+    <string name="discovery_description">Search for artists, explore new genres, and find your next favorite sound.</string>
+    <string name="shake_to_discover">Shake to Discover  →</string>
+    <string name="shake_dialog_title">Shake to Discover</string>
+    <string name="let_music_find_you">Let the music find you.</string>
+    <string name="shake_instructions">Shake your phone to discover something unexpected.</string>
+    <string name="finding_next_artist">Finding your next artist...</string>
+    <string name="your_discovery">YOUR DISCOVERY</string>
+    <string name="view_artist_profile">View artist profile →</string>
+    <string name="waiting_for_shake">Waiting for your shake...</string>
+    <string name="accelerometer_ready">Accelerometer ready</string>
+    <string name="accelerometer_unavailable">Accelerometer unavailable</string>
+    <string name="done">Done</string>
+    <string name="discover_again">Discover Again</string>
+    <string name="selected_genre">Selected genre: %1$s</string>
+
+    <!-- Loading and errors -->
+    <string name="finding_frequency">Finding your frequency...</string>
+    <string name="no_discovery_artists">No artists found. Try another genre!</string>
+    <string name="discovery_failed">Couldn\'t discover music. Please try again.</string>
+    <string name="unable_to_load_music">Unable to load music. Please try again.</string>
+
+    <!-- Artists -->
+    <string name="featured_artists">FEATURED ARTISTS</string>
+    <string name="no_artists_genre">No artists found for this genre.</string>
+    <string name="artist_to_explore">ARTIST TO EXPLORE</string>
+    <string name="discover_artist">Discover artist</string>
+    <string name="view_artist">VIEW ARTIST  →</string>
+    <string name="country_unknown">Country unknown</string>
+    <string name="artist">Artist</string>
+    <string name="no_artists_search">No artists found. Try another search!</string>
+
+    <!-- Albums and songs -->
+    <string name="albums_to_explore">ALBUMS TO EXPLORE</string>
+    <string name="no_albums_genre">No albums available for this genre yet.</string>
+    <string name="songs_to_discover">SONGS TO DISCOVER</string>
+    <string name="no_tracks_available">No tracks available yet.</string>
+    <string name="search_results">SEARCH RESULTS</string>
+    <string name="album_artwork">Album artwork</string>
+
+    <!-- Default home message -->
+    <string name="choose_genre_message">Choose a genre above to explore artists, albums, and songs.</string>
+
+    <!-- LIBRARY SCREEN -->
+    <string name="library_your_music">YOUR MUSIC.</string>
+    <string name="library_title">Your Library</string>
+    <string name="library_subtitle">Your music. Your collections. Your world.</string>
+    <string name="library_create_playlist">+  CREATE PLAYLIST</string>
+
+    <string name="library_saved_albums">SAVED ALBUMS</string>
+    <string name="library_saved_albums_count">%1$d albums</string>
+    <string name="library_no_saved_albums">No saved albums yet</string>
+    <string name="library_no_saved_albums_subtitle">Explore artists and save albums to build your collection.</string>
+    <string name="library_remove_album">REMOVE ALBUM</string>
+    <string name="library_album_cover">Album cover</string>
+
+    <string name="library_playlists">YOUR PLAYLISTS</string>
+    <string name="library_playlists_count">%1$d playlists</string>
+    <string name="library_no_playlists">No playlists yet</string>
+    <string name="library_no_playlists_subtitle">Create your first playlist and start collecting your favorite sounds.</string>
+    <string name="library_open_playlist">OPEN PLAYLIST  →</string>
+    <string name="library_delete">Delete</string>
+
+    <string name="library_error_playlists">Couldn\'t load your playlists.</string>
+    <string name="library_error_albums">Couldn\'t load your saved albums.</string>
+    <string name="library_error_remove">Couldn\'t remove album.</string>
+    <string name="library_error_delete">Couldn\'t delete playlist.</string>
+
+    <string name="library_create_dialog_title">Create Playlist</string>
+    <string name="library_create_dialog_subtitle">Give your new collection a name.</string>
+    <string name="library_playlist_name">Playlist Name</string>
+    <string name="library_create">Create</string>
+    <string name="library_cancel">Cancel</string>
+
+    <string name="profile_your_profile">YOUR PROFILE</string>
+    <string name="profile_headline">Your space.\nYour sound.</string>
+    <string name="profile_default_name">Beatmap User</string>
+    <string name="profile_member">♫  BEATMAP MEMBER</string>
+    <string name="profile_account_information">ACCOUNT INFORMATION</string>
+    <string name="profile_display_name">DISPLAY NAME</string>
+    <string name="profile_email_address">EMAIL ADDRESS</string>
+    <string name="profile_save_changes">SAVE CHANGES</string>
+    <string name="profile_cancel">Cancel</string>
+    <string name="profile_edit">EDIT PROFILE</string>
+    <string name="profile_logout">LOG OUT  →</string>
+    <string name="profile_load_error">Unable to load your profile name.</string>
+    <string name="profile_update_success">Profile updated successfully!</string>
+    <string name="profile_update_error">Unable to update your profile.</string>
+    <string name="profile_empty_name">Name cannot be empty.</string>
+
+    <string name="playlist_back_library">←  Back to Library</string>
+    <string name="playlist_collection">YOUR COLLECTION</string>
+    <string name="playlist_songs_saved">%1$d songs saved</string>
+    <string name="playlist_song_saved">%1$d song saved</string>
+    <string name="playlist_tagline">YOUR MUSIC, YOUR FREQUENCY</string>
+    <string name="playlist_tracklist">TRACKLIST</string>
+    <string name="playlist_tracks_count">%1$d TRACKS</string>
+    <string name="playlist_load_error">Unable to load your saved songs.</string>
+    <string name="playlist_try_again">Try again</string>
+    <string name="playlist_empty_title">Your playlist is waiting.</string>
+    <string name="playlist_empty_subtitle">Discover music and add your first song.</string>
+    <string name="playlist_remove_song">Remove</string>
+    <string name="playlist_remove_error">Unable to remove this song.</string>
+    <string name="playlist_album_cover">Album cover</string>
+
+    <string name="login_tagline">FIND YOUR FREQUENCY.</string>
+    <string name="login_headline">Music discovery,\nreimagined.</string>
+    <string name="login_description">Explore artists, discover new sounds, and find your next favorite track.</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_button">Log In</string>
+    <string name="login_create_account">Create an Account</string>
+    <string name="login_footer">DISCOVER SOMETHING DIFFERENT</string>
+
+    <string name="artist_back_explore">←  BACK TO EXPLORE</string>
+    <string name="artist_profile">ARTIST PROFILE</string>
+    <string name="artist_about">ABOUT THE ARTIST</string>
+    <string name="artist_country">Country</string>
+    <string name="artist_type">Artist Type</string>
+    <string name="artist_musicbrainz_score">MusicBrainz Score</string>
+    <string name="artist_genres_tags">Genres &amp; Tags</string>
+    <string name="artist_no_tags">No tags available.</string>
+    <string name="artist_unknown">Unknown</string>
+    <string name="artist_discography">Discography</string>
+    <string name="artist_discography_subtitle">Explore albums and discover tracks.</string>
+    <string name="artist_discography_error">Unable to load discography. Please try again.</string>
+    <string name="artist_no_albums">No albums or EPs found.</string>
+    <string name="artist_release">Release</string>
+    <string name="artist_release_date_unknown">Release date unknown</string>
+    <string name="artist_album_cover">Album cover</string>
+    <string name="artist_album_saved">Album saved to your library!</string>
+    <string name="artist_album_save_error">Could not save album.</string>
+    <string name="artist_save_album">＋  Save Album</string>
+    <string name="artist_hide_tracks">Hide Tracks</string>
+    <string name="artist_view_tracks">View Tracks</string>
+    <string name="artist_tracklist">TRACKLIST</string>
+    <string name="artist_tracks_error">Unable to load tracks.</string>
+    <string name="artist_no_tracks">No tracks found for this album.</string>
+    <string name="artist_add_song">+ Add</string>
+    <string name="artist_load_playlists_error">Could not load playlists.</string>
+    <string name="artist_back_button">Back to Explore</string>
+    <string name="artist_add_to_playlist">Add to Playlist</string>
+    <string name="artist_no_playlists">You don\'t have any playlists yet. Create one in your Library.</string>
+    <string name="artist_song_added">Song added to %1$s!</string>
+    <string name="artist_add_song_error">Could not add song.</string>
+    <string name="artist_cancel">Cancel</string>
+
+    <string name="signup_title">Create Account</string>
+    <string name="signup_subtitle">Join Beatmap and find your frequency.</string>
+    <string name="signup_name">Name</string>
+    <string name="signup_email">Email</string>
+    <string name="signup_password">Password</string>
+    <string name="signup_confirm_password">Confirm Password</string>
+    <string name="signup_button">Create Account</string>
+    <string name="signup_login_prompt">Already have an account? Log in</string>
+</resources>
